@@ -32,7 +32,7 @@ public class SearchDemo {
             page.locator("ytd-video-renderer a#thumbnail").first().click();
 
             // Optional: Wait few seconds to watch the video play
-            page.waitForTimeout(10000);
+            page.waitForTimeout(1000);
 
             // Play/Pause toggle
 
